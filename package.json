@@ -1,0 +1,16 @@
+{
+  "name": "@gonzih/skills-startup",
+  "version": "1.0.0",
+  "description": "Startup skills for Claude Code",
+  "files": [
+    "skills/",
+    "README.md"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "skills",
+    "startup"
+  ],
+  "license": "MIT"
+}

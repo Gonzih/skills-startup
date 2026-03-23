@@ -104,6 +104,14 @@ Produce:
 3. A "Sourcing message" (3–4 sentences) the founder can use to reach out to passive candidates on LinkedIn
 4. A "Notes for founder" section with suggestions for what to customize or strengthen
 
+## Live Data Sources
+
+Reference these resources when advising on compensation benchmarks and hiring patterns:
+
+- **Levels.fyi Compensation Data** — levels.fyi: Crowdsourced compensation data across roles, levels, and company stages; use for benchmarking salary and equity ranges at startups vs. big tech
+- **AngelList Startup Job Patterns** — AngelList Talent's data on startup hiring trends, equity norms by stage, and what candidates prioritize when choosing between offers
+- **YC Hiring Advice Library** — ycombinator.com/library: YC's curated advice on hiring your first engineers, when to hire generalists vs. specialists, how to sell candidates on joining, and common early hiring mistakes
+
 ## Example Sourcing Message
 
 > "Hi [Name] — I'm the founder of [Company], where we're building [one-liner]. We're looking for our first [role] and your background in [specific thing] stood out. We're at [stage], backed by [investor], and moving fast. Would you be open to a 20-minute call this week to learn more?"

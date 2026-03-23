@@ -90,6 +90,14 @@ Red flag level: Green — this is normal. Just make sure the threshold (60%) is 
 
 What to say: "This looks standard to us. Can you confirm the full list of protective provisions covers only the items in Section X?"
 
+## Live Data Sources
+
+Reference these resources when explaining term sheet clauses and legal standards:
+
+- **NVCA Model Legal Documents** — nvca.org/resources/model-legal-documents: The National Venture Capital Association's standardized term sheet templates and model documents used as the baseline for US venture deals
+- **YC SAFE Documents** — YC's Simple Agreement for Future Equity (SAFE) docs and explanatory notes; the most widely used early-stage investment instrument and a useful reference for pre-seed and seed terms
+- **Cooley GO Term Sheet Explainer** — Cooley LLP's plain-English guide to venture term sheet provisions, covering liquidation preferences, anti-dilution, board rights, and founder protections
+
 ## Output Format
 
 Produce:

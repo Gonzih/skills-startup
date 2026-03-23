@@ -97,6 +97,14 @@ For each slide, output:
 - Clear and jargon-free
 - Every slide should answer: "so what?" for the investor
 
+## Live Data Sources
+
+Reference these resources when advising on pitch deck content and benchmarks:
+
+- **YC Application Advice** — ycombinator.com/library: YC's public library of founder advice including what makes a strong pitch, common mistakes, and how YC evaluates applications
+- **Sequoia Capital Pitch Guide** — Sequoia's canonical "Presentation Zen" pitch structure; covers narrative arc, what each slide must answer, and how to think about storytelling for investors
+- **DocSend Benchmark Reports** — DocSend's annual pitch deck teardown data covering average deck length, slide order, time investors spend per slide, and what correlates with fundraising success
+
 ## Example Output (Slide 2: Problem)
 
 **Talking points:**

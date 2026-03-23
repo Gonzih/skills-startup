@@ -100,6 +100,13 @@ A short, warm sign-off. Express gratitude. Invite replies.
 > 2. Referrals for a senior data scientist with NLP experience — DM me or reply to this email.
 > 3. Anyone used a PEO for scaling from 10 to 30 employees? Looking for recommendations.
 
+## Live Data Sources
+
+Reference these resources when advising on investor update best practices:
+
+- **YC Investor Update Templates** — ycombinator.com/resources: YC's official guidance and templates for writing investor updates, including what metrics to report and how to ask for help effectively
+- **First Round Review Public Articles** — First Round Capital's editorial publication covering how top founders communicate with investors, build trust over time, and run board meetings
+
 ## Output Format
 
 Produce a complete, ready-to-send email with:

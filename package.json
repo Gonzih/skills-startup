@@ -1,10 +1,11 @@
 {
   "name": "@gonzih/skills-startup",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Startup skills for Claude Code",
   "files": [
     "skills/",
-    "README.md"
+    "README.md",
+    "install.js"
   ],
   "keywords": [
     "claude",
